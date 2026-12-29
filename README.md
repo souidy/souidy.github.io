@@ -8,5 +8,10 @@ Technicienne en formation en infrastructure digitale (2025–2027), à la recher
 - Windows, CMD, PowerShell
 - SQL et analyse de logs
 
+## Projets
+- Réseau sous Packet Tracer
+- Serveur Windows DHCP et DNS
+- Scripting et bases de données
+
 ## Contact
 lamyaasouidy22@gmail.com
